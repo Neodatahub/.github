@@ -1,0 +1,47 @@
+name: Bug
+description: Comportamento inesperado ou erro.
+title: ""
+type: Bug
+projects: ["Neodatahub/2"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Título:** descreva o sintoma, não a causa. Ex.: `Painel Admin não carrega lista de clientes após filtro por data`
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options:
+        - Produção
+        - Homologação
+        - Desenvolvimento
+    validations:
+      required: true
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências
+      description: Prints, logs, IDs de requisição. Não inclua senhas, tokens ou dados pessoais de clientes.
