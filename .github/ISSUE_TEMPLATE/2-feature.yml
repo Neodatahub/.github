@@ -1,0 +1,38 @@
+name: Feature
+description: Capacidade entregue ao usuário, parte de um Epic.
+title: ""
+type: Feature
+projects: ["Neodatahub/2"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Título:** capacidade do ponto de vista do usuário. Ex.: `Login com Microsoft Entra ID no Customer Panel`
+        Vincule esta Feature ao Epic (campo **Parent issue**) e quebre em Tasks como sub-issues.
+  - type: textarea
+    id: historia
+    attributes:
+      label: História de usuário
+      value: |
+        Como **<perfil>**, quero **<ação>** para **<benefício>**.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: tecnico
+    attributes:
+      label: Notas técnicas
+      description: Repositórios/componentes afetados, APIs, migrações, impactos.
+  - type: textarea
+    id: design
+    attributes:
+      label: Design / referências
+      description: Links de Figma, documentos, prints.
