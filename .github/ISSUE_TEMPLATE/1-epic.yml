@@ -1,6 +1,5 @@
 name: Epic
 description: Iniciativa grande, com resultado de negócio, que agrupa várias Features.
-title: ""
 projects: ["Neodatahub/2"]
 body:
   - type: markdown
