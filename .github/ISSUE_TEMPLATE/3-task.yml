@@ -1,0 +1,24 @@
+name: Task
+description: Trabalho técnico específico, normalmente parte de uma Feature.
+title: ""
+type: Task
+projects: ["Neodatahub/2"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Título:** verbo no infinitivo + o que muda. Ex.: `Criar endpoint de refresh token no APIM`
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser feito
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Definição de pronto
+      value: |
+        - [ ] Código revisado (PR aprovado)
+        - [ ] Testes adicionados/atualizados
+        - [ ] 
