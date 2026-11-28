@@ -1,6 +1,5 @@
 name: Task
 description: Trabalho técnico específico, normalmente parte de uma Feature.
-title: ""
 type: Task
 projects: ["Neodatahub/2"]
 body:
