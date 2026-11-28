@@ -1,6 +1,5 @@
 name: Bug
 description: Comportamento inesperado ou erro.
-title: ""
 type: Bug
 projects: ["Neodatahub/2"]
 body:
