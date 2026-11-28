@@ -1,0 +1,53 @@
+name: Epic
+description: Iniciativa grande, com resultado de negócio, que agrupa várias Features.
+title: ""
+projects: ["Neodatahub/2"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Título:** substantivo que descreva o resultado. Ex.: `Autenticação unificada dos painéis`
+        Depois de criar, adicione as Features como **sub-issues** deste Epic.
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qual resultado de negócio este Epic entrega e por que é importante agora?
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Escopo
+      description: O que está dentro e o que está fora deste Epic.
+      value: |
+        **Dentro:**
+        -
+
+        **Fora:**
+        -
+    validations:
+      required: true
+  - type: checkboxes
+    id: plataformas
+    attributes:
+      label: Plataformas impactadas
+      options:
+        - label: Website
+        - label: Customer Panel
+        - label: Admin Panel
+        - label: Service Backend
+        - label: Microservices
+        - label: APIM
+        - label: Shared Assets
+  - type: textarea
+    id: sucesso
+    attributes:
+      label: Critérios de sucesso
+      description: Como saberemos que o Epic foi concluído com sucesso (métricas, marcos)?
+    validations:
+      required: true
+  - type: textarea
+    id: riscos
+    attributes:
+      label: Riscos e dependências
