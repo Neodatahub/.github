@@ -1,6 +1,5 @@
 name: Feature
 description: Capacidade entregue ao usuário, parte de um Epic.
-title: ""
 type: Feature
 projects: ["Neodatahub/2"]
 body:
